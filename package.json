@@ -1,0 +1,12 @@
+{
+  "name": "shaheer-portfolio",
+  "private": true,
+  "scripts": {
+    "start": "serve -l 3000 .",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "serve": "^14.2.4"
+  }
+}
